@@ -1,0 +1,23 @@
+:root { --lavender-100: oklch(0.89 0.026 310); }
+.hero-mascot {
+  position: absolute;
+  z-index: 3;
+  top: clamp(20px, 4vw, 56px);
+  right: clamp(0px, 1vw, 12px);
+  width: clamp(92px, 12vw, 142px);
+  height: clamp(104px, 14vw, 160px);
+  display: grid;
+  place-items: center;
+  border-radius: 50% 50% 42% 42%;
+  background: var(--lavender-100);
+  box-shadow: 0 16px 38px oklch(0.30 0.03 235 / .12);
+  transform: rotate(3deg);
+  pointer-events: none;
+}
+.hero-mascot img { width: 86%; height: 90%; object-fit: contain; }
+.approach-intro { display: grid; grid-template-columns: 84px minmax(0, 1fr); align-items: center; gap: 18px; }
+.approach-intro img { width: 84px; height: 96px; padding: 6px; border-radius: 50%; background: var(--mint-100); object-fit: contain; }
+.approach-intro p { margin: 0; color: var(--ink-650); }
+.success-mascot-wrap { position: relative; width: 112px; height: 118px; display: grid; place-items: center; margin-bottom: 6px; border-radius: 50%; background: var(--mint-100); }
+.success-mascot { width: 100px; height: 108px; object-fit: contain; }
+.success-mascot-badge { position: absolute; right: 0; bottom: 5px; width: 32px; height: 32px; display: grid; place-items: center; border: 3px solid var(--paper-50); border-radius: 50%; background: var(--ink-950); color: var(--paper-50); }
